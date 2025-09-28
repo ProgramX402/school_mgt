@@ -1,0 +1,18 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# PHP/Composer
+vendor/
+composer.lock
+
+# Node (if used)
+node_modules/
+
+# Env/Config
+config/db.php
+.env
+
+# IDE
+.idea/
+.vscode/
